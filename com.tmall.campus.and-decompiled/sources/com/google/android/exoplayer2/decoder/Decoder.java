@@ -1,0 +1,19 @@
+package com.google.android.exoplayer2.decoder;
+
+import androidx.annotation.Nullable;
+import com.google.android.exoplayer2.decoder.DecoderException;
+
+/* JADX INFO: loaded from: classes4.dex */
+public interface Decoder<I, O, E extends DecoderException> {
+    @Nullable
+    I dequeueInputBuffer() throws DecoderException;
+
+    @Nullable
+    O dequeueOutputBuffer() throws DecoderException;
+
+    void flush();
+
+    void queueInputBuffer(I i) throws DecoderException;
+
+    void release();
+}

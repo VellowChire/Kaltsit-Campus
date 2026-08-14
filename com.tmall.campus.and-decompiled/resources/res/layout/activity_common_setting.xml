@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.tmall.campus.p1499ui.widget.CampusTitleBar
+        android:id="@+id/title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:title="@string/title_common_setting"/>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_auto_play"
+        android:background="@drawable/bg_white_8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginHorizontal="@dimen/dp_12">
+        <TextView
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/color_191919"
+            android:id="@+id/tv_auto_play"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/mobile_video_auto_play"
+            android:layout_marginStart="@dimen/dp_12"
+            android:layout_marginVertical="@dimen/dp_16"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <Switch
+            android:scrollbarThumbVertical="@dimen/dp_2"
+            android:scrollbarTrackHorizontal="@dimen/dp_2"
+            android:id="@+id/switch_auto_play"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_24"
+            android:checked="true"
+            android:thumb="@drawable/selector_recommend_thumb"
+            android:track="@drawable/selector_recommend_track"
+            android:layout_marginEnd="@dimen/dp_12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.smartdigimkt.sdk.basead.p1406ui.PlayerView
+        android:id="@+id/sdm_myoffer_media_ad_video_player"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</merge>

@@ -1,0 +1,84 @@
+package com.tmall.campus.p1499ui;
+
+/* JADX INFO: loaded from: classes7.dex */
+public final class R$layout {
+    public static int activity_splash = 2131558497;
+    public static int custom_item_trailing_load_more = 2131558656;
+    public static int dialog_app_widget_guide = 2131558678;
+    public static int dialog_base_confirm = 2131558679;
+    public static int dialog_base_loading = 2131558680;
+    public static int dialog_bottom_list = 2131558683;
+    public static int dialog_campus_card = 2131558684;
+    public static int dialog_chat_limit = 2131558686;
+    public static int dialog_common_bottom = 2131558694;
+    public static int dialog_common_loading = 2131558695;
+    public static int dialog_confirm_purchase = 2131558696;
+    public static int dialog_download_resource = 2131558701;
+    public static int dialog_give_flower = 2131558709;
+    public static int dialog_guide_authentication = 2131558711;
+    public static int dialog_input_confirm = 2131558715;
+    public static int dialog_loop = 2131558720;
+    public static int dialog_notification = 2131558729;
+    public static int dialog_pag_animation = 2131558732;
+    public static int dialog_protocol_confirm = 2131558736;
+    public static int dialog_real_education = 2131558738;
+    public static int dialog_try_ai_post = 2131558747;
+    public static int fragment_expression = 2131558783;
+    public static int header_refresh_loading = 2131558863;
+    public static int header_refresh_post = 2131558865;
+    public static int item_bottom_text = 2131558898;
+    public static int item_download_resource = 2131558936;
+    public static int item_expression = 2131558938;
+    public static int item_expression_recent = 2131558939;
+    public static int item_flow = 2131558943;
+    public static int item_leading_load_more = 2131558957;
+    public static int item_main_quicklink = 2131558958;
+    public static int item_main_tab = 2131558959;
+    public static int item_new_member_benefits = 2131558972;
+    public static int item_personal_function_tab = 2131558985;
+    public static int item_personal_tag = 2131558986;
+    public static int item_post_photo = 2131558995;
+    public static int item_post_vote_option = 2131558997;
+    public static int item_product_banner = 2131558998;
+    public static int item_profile_order = 2131559000;
+    public static int item_profile_quicklink = 2131559002;
+    public static int item_profile_tool = 2131559003;
+    public static int item_school_left = 2131559007;
+    public static int item_school_right = 2131559008;
+    public static int item_school_right_title = 2131559009;
+    public static int item_settings = 2131559019;
+    public static int item_share = 2131559020;
+    public static int item_tab_community = 2131559036;
+    public static int item_tab_emoji = 2131559037;
+    public static int item_trailing_load_more = 2131559048;
+    public static int item_users = 2131559053;
+    public static int layout_abnormal_state = 2131559259;
+    public static int layout_emoji_board = 2131559265;
+    public static int layout_expression_pre_left = 2131559273;
+    public static int layout_expression_pre_mid = 2131559274;
+    public static int layout_expression_pre_right = 2131559275;
+    public static int layout_post_view = 2131559285;
+    public static int layout_title_bar = 2131559289;
+    public static int popup_page_browse_countdown = 2131559470;
+    public static int view_benefits_scroll_bar = 2131559719;
+    public static int view_bottom_operating = 2131559720;
+    public static int view_bubble = 2131559721;
+    public static int view_cleanable_edittext = 2131559734;
+    public static int view_cleanable_search_edittext = 2131559735;
+    public static int view_empty = 2131559741;
+    public static int view_feedback_popupwindow = 2131559742;
+    public static int view_flower_count = 2131559745;
+    public static int view_flower_loading = 2131559746;
+    public static int view_fullscreen_loading = 2131559748;
+    public static int view_notification_pop = 2131559757;
+    public static int view_personal_tag = 2131559760;
+    public static int view_product_banner = 2131559768;
+    public static int view_school_tools = 2131559774;
+    public static int view_send_flower = 2131559777;
+    public static int view_share = 2131559780;
+    public static int view_share_copied = 2131559781;
+    public static int view_triple_avatar = 2131559784;
+
+    private R$layout() {
+    }
+}

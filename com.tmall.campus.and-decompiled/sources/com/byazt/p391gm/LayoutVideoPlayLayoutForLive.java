@@ -1,0 +1,116 @@
+package com.byazt.p391gm;
+
+import android.R;
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.graphics.Color;
+import android.graphics.drawable.BitmapDrawable;
+import android.graphics.drawable.ClipDrawable;
+import android.graphics.drawable.Drawable;
+import android.graphics.drawable.GradientDrawable;
+import android.graphics.drawable.LayerDrawable;
+import android.view.View;
+import android.widget.ImageView;
+import android.widget.RelativeLayout;
+import com.alibaba.wireless.security.SecExceptionCode;
+import com.byazt.ivl.C8456i;
+import com.byazt.p440im.TTProgressBar;
+import com.byazt.p505ln.C8819lg;
+import com.byazt.p675tg.InterfaceC10114vf;
+import com.byazt.p743wj.InterfaceC10458vf;
+import com.byazt.p817zn.C11112ab;
+import com.byazt.xtd.TTViewStub;
+
+/* JADX INFO: loaded from: classes3.dex */
+@InterfaceC10114vf(m49241vf = {0, 1, SecExceptionCode.SEC_ERROR_SET_GLOBAL_USER_DATA, 2026})
+public class LayoutVideoPlayLayoutForLive extends RelativeLayout {
+    public LayoutVideoPlayLayoutForLive(Context context) {
+        super(context);
+        m35710vf(context);
+    }
+
+    /* JADX INFO: renamed from: vf */
+    private void m35710vf(final Context context) {
+        RelativeLayout relativeLayout = new RelativeLayout(context);
+        relativeLayout.setId(2114387714);
+        relativeLayout.setLayoutParams(new RelativeLayout.LayoutParams(-1, -2));
+        RelativeLayout relativeLayout2 = new RelativeLayout(context);
+        relativeLayout2.setId(2114387900);
+        relativeLayout2.setLayoutParams(new RelativeLayout.LayoutParams(-1, -1));
+        relativeLayout2.setBackgroundColor(0);
+        relativeLayout2.setGravity(17);
+        ImageView imageView = new ImageView(context);
+        imageView.setId(2114387651);
+        imageView.setLayoutParams(new RelativeLayout.LayoutParams(-1, -1));
+        imageView.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        final TTProgressBar tTProgressBar = new TTProgressBar(context);
+        tTProgressBar.setId(2114387631);
+        RelativeLayout.LayoutParams layoutParams = new RelativeLayout.LayoutParams(C11112ab.m54256t(context, 60.0f), C11112ab.m54256t(context, 60.0f));
+        layoutParams.addRule(13);
+        tTProgressBar.setLayoutParams(layoutParams);
+        C8819lg.m41043vf(context, "tt_normalscreen_loading", new InterfaceC10458vf<Bitmap>() { // from class: com.byazt.gm.LayoutVideoPlayLayoutForLive.1
+            @Override // com.byazt.p743wj.InterfaceC10458vf
+            /* JADX INFO: renamed from: vf, reason: avoid collision after fix types in other method and merged with bridge method [inline-methods] */
+            public void mo26956vf(Bitmap bitmap) {
+                tTProgressBar.setIndeterminateDrawable(C8456i.m38669vf(context, new BitmapDrawable(context.getResources(), bitmap), 0, 360, 0.5f, 0.5f));
+            }
+        }, 320);
+        relativeLayout2.addView(imageView);
+        relativeLayout2.addView(tTProgressBar);
+        relativeLayout.addView(relativeLayout2);
+        View viewInflate = new C7995t().inflate(context);
+        viewInflate.setId(2114387888);
+        relativeLayout.addView(viewInflate);
+        View viewInflate2 = new C7992dt().inflate(context);
+        viewInflate2.setId(2114387688);
+        relativeLayout.addView(viewInflate2);
+        ImageView imageView2 = new ImageView(context);
+        imageView2.setId(2114387626);
+        imageView2.setLayoutParams(new RelativeLayout.LayoutParams(-2, -2));
+        imageView2.setScaleType(ImageView.ScaleType.CENTER);
+        C8819lg.m41042vf(context, "tt_new_play_video", imageView2, 320);
+        imageView2.setVisibility(8);
+        relativeLayout.addView(imageView2);
+        TTProgressBar tTProgressBar2 = new TTProgressBar(context, null, R.style.Widget.ProgressBar.Horizontal);
+        tTProgressBar2.setIndeterminate(false);
+        tTProgressBar2.setId(2114387653);
+        RelativeLayout.LayoutParams layoutParams2 = new RelativeLayout.LayoutParams(-1, C11112ab.m54256t(context, 1.5f));
+        layoutParams2.addRule(12);
+        tTProgressBar2.setBackgroundColor(0);
+        tTProgressBar2.setIndeterminateDrawable(null);
+        tTProgressBar2.setMax(100);
+        GradientDrawable gradientDrawable = new GradientDrawable();
+        gradientDrawable.setColor(Color.parseColor("#A5FFFFFF"));
+        float fM54256t = C11112ab.m54256t(context, 1.0f);
+        gradientDrawable.setCornerRadius(fM54256t);
+        int iM54256t = C11112ab.m54256t(context, 2.0f);
+        gradientDrawable.setSize(-1, iM54256t);
+        GradientDrawable gradientDrawable2 = new GradientDrawable();
+        gradientDrawable2.setColor(Color.parseColor("#FFFFFFFF"));
+        gradientDrawable2.setCornerRadius(fM54256t);
+        gradientDrawable2.setSize(-1, iM54256t);
+        ClipDrawable clipDrawable = new ClipDrawable(gradientDrawable2, 3, 1);
+        GradientDrawable gradientDrawable3 = new GradientDrawable();
+        gradientDrawable3.setColor(Color.parseColor("#FFF85959"));
+        gradientDrawable3.setCornerRadius(fM54256t);
+        gradientDrawable3.setSize(-1, iM54256t);
+        tTProgressBar2.setProgressDrawable(new LayerDrawable(new Drawable[]{gradientDrawable, clipDrawable, new ClipDrawable(gradientDrawable3, 3, 1)}));
+        tTProgressBar2.setVisibility(8);
+        relativeLayout.addView(tTProgressBar2, layoutParams2);
+        View tTViewStub = new TTViewStub(context, new C7997w());
+        tTViewStub.setId(2114387744);
+        tTViewStub.setLayoutParams(new RelativeLayout.LayoutParams(-1, -1));
+        relativeLayout.addView(tTViewStub);
+        View tTViewStub2 = new TTViewStub(context, new C7991a());
+        tTViewStub2.setId(2114387666);
+        tTViewStub2.setLayoutParams(new RelativeLayout.LayoutParams(-1, -1));
+        relativeLayout.addView(tTViewStub2);
+        View tTViewStub3 = new TTViewStub(context, new C7994mj());
+        tTViewStub3.setId(2114387828);
+        RelativeLayout.LayoutParams layoutParams3 = new RelativeLayout.LayoutParams(-2, -2);
+        layoutParams3.addRule(13);
+        tTViewStub3.setLayoutParams(layoutParams3);
+        relativeLayout.addView(tTViewStub3);
+        addView(relativeLayout);
+    }
+}

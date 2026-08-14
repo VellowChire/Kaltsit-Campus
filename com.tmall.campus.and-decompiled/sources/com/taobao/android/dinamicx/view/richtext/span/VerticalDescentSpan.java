@@ -1,0 +1,25 @@
+package com.taobao.android.dinamicx.view.richtext.span;
+
+import android.graphics.Paint;
+import android.text.TextPaint;
+import android.text.style.CharacterStyle;
+import androidx.annotation.NonNull;
+
+/* JADX INFO: loaded from: classes6.dex */
+public class VerticalDescentSpan extends CharacterStyle implements PublicCloneable {
+    @Override // android.text.style.CharacterStyle
+    public void updateDrawState(TextPaint textPaint) {
+        textPaint.baselineShift = getBaseLineShift(textPaint);
+    }
+
+    public int getBaseLineShift(Paint paint) {
+        Paint.FontMetricsInt fontMetricsInt = paint.getFontMetricsInt();
+        return fontMetricsInt.descent - fontMetricsInt.bottom;
+    }
+
+    @Override // com.taobao.android.dinamicx.view.richtext.span.PublicCloneable
+    @NonNull
+    public Object clone() {
+        return new VerticalDescentSpan();
+    }
+}

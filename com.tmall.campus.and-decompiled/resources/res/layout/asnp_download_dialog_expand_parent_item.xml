@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <View
+        android:id="@+id/addep_item_divider_view"
+        android:background="@drawable/asnp_divider_dotted_line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/adscope_dimen_2"
+        android:layout_marginTop="@dimen/adscope_dimen_15"
+        android:layerType="software"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/adscope_dimen_15"
+        android:layout_marginRight="@dimen/adscope_dimen_5">
+        <TextView
+            android:textSize="@dimen/adscope_textSize_14"
+            android:textColor="#333333"
+            android:id="@+id/addep_title_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"/>
+        <ImageView
+            android:id="@+id/addep_fold_iv"
+            android:layout_width="@dimen/adscope_dimen_18"
+            android:layout_height="@dimen/adscope_dimen_18"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"/>
+    </RelativeLayout>
+</LinearLayout>

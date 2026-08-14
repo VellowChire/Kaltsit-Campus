@@ -1,0 +1,80 @@
+package com.tmall.campus.assistant;
+
+/* JADX INFO: loaded from: classes7.dex */
+public final class R$drawable {
+    public static int bg_ai_chat_self = 2131231098;
+    public static int bg_assist_photo_solve = 2131231130;
+    public static int bg_assist_photo_solve_input_corner_50 = 2131231131;
+    public static int bg_assist_photo_solve_input_corner_8 = 2131231132;
+    public static int bg_card_indicator = 2131231191;
+    public static int bg_card_indicator_selected = 2131231192;
+    public static int bg_chat_edit_normal = 2131231199;
+    public static int bg_chat_edit_quick = 2131231200;
+    public static int bg_chat_send_panel_normal = 2131231206;
+    public static int bg_chat_send_panel_quick = 2131231207;
+    public static int bg_choose_item = 2131231209;
+    public static int bg_choose_main_btn = 2131231210;
+    public static int bg_choose_sub_btn = 2131231211;
+    public static int bg_d9ffffff_8 = 2131231232;
+    public static int bg_f8f8f8_6 = 2131231278;
+    public static int bg_ff2842_2 = 2131231285;
+    public static int bg_main_guide = 2131231332;
+    public static int bg_notification_stroke = 2131231370;
+    public static int bg_page_notification = 2131231379;
+    public static int bg_photo_selector = 2131231393;
+    public static int bg_preset_view = 2131231430;
+    public static int bg_preset_view_shadow = 2131231431;
+    public static int bg_question_preset_8 = 2131231441;
+    public static int bg_recommend_topics = 2131231452;
+    public static int bg_red_r_8 = 2131231458;
+    public static int bg_red_r_b_8 = 2131231459;
+    public static int bg_red_r_t_8 = 2131231460;
+    public static int bg_view_more_button = 2131231535;
+    public static int bg_voice_record_button = 2131231537;
+    public static int bg_voice_record_button_selected = 2131231538;
+    public static int bg_voice_record_main = 2131231539;
+    public static int ic_ai_avatar = 2131231741;
+    public static int ic_ai_logo = 2131231745;
+    public static int ic_ai_refresh_topic = 2131231759;
+    public static int ic_ai_thinking = 2131231765;
+    public static int ic_ai_thinking_rotate = 2131231766;
+    public static int ic_answer_copy = 2131231771;
+    public static int ic_answer_retry = 2131231774;
+    public static int ic_assist_ai_title = 2131231781;
+    public static int ic_assist_answer_records_black = 2131231782;
+    public static int ic_assist_deepseek = 2131231783;
+    public static int ic_assist_keyboard = 2131231784;
+    public static int ic_assist_left_red_arrow = 2131231785;
+    public static int ic_assist_master_thinking = 2131231786;
+    public static int ic_assist_photo = 2131231787;
+    public static int ic_assist_thinking_core = 2131231788;
+    public static int ic_assist_thinking_loading = 2131231789;
+    public static int ic_camera = 2131231877;
+    public static int ic_campus_choose = 2131231881;
+    public static int ic_chat_history = 2131231894;
+    public static int ic_close_dark = 2131231905;
+    public static int ic_create_session = 2131231925;
+    public static int ic_expand = 2131231982;
+    public static int ic_finger = 2131232018;
+    public static int ic_history_clean = 2131232056;
+    public static int ic_image_delete = 2131232061;
+    public static int ic_invalid = 2131232071;
+    public static int ic_preset_close = 2131232209;
+    public static int ic_preset_logo = 2131232210;
+    public static int ic_preset_title = 2131232211;
+    public static int ic_question_arrow_right = 2131232225;
+    public static int ic_remove = 2131232243;
+    public static int ic_send = 2131232284;
+    public static int ic_send_add = 2131232285;
+    public static int ic_send_failed = 2131232287;
+    public static int ic_simple_card = 2131232307;
+    public static int ic_stop_stroke = 2131232320;
+    public static int ic_upload_retry = 2131232383;
+    public static int ic_uploading = 2131232384;
+    public static int ic_voice = 2131232393;
+    public static int image_uploading_rotate = 2131232476;
+    public static int stroke_e1e1e1_0_5 = 2131233171;
+
+    private R$drawable() {
+    }
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:paddingBottom="@dimen/dp_14"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tmall.campus.community.post.p1489ui.CommentItemView
+        android:id="@+id/comment_item_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_12"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <com.tmall.campus.community.post.p1489ui.CommentItemView
+        android:id="@+id/secondary_comment_item_view"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginStart="@dimen/dp_48"
+        app:layout_constraintTop_toBottomOf="@+id/comment_item_view"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp_12"
+        android:textColor="#4e67a4"
+        android:id="@+id/show_more_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_5"
+        android:layout_marginStart="@dimen/dp_36"
+        app:layout_constraintStart_toStartOf="@+id/secondary_comment_item_view"
+        app:layout_constraintTop_toBottomOf="@+id/secondary_comment_item_view"
+        app:layout_goneMarginStart="@dimen/dp_0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

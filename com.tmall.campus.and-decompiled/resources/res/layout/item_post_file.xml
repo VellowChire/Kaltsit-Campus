@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:id="@+id/iv_file_icon"
+        android:layout_width="@dimen/dp_16"
+        android:layout_height="@dimen/dp_16"
+        android:layout_marginStart="@dimen/dp_12"/>
+    <TextView
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/color_666666"
+        android:ellipsize="end"
+        android:id="@+id/tv_file_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/dp_4"
+        android:layout_marginVertical="@dimen/dp_7_5"/>
+    <FrameLayout
+        android:id="@+id/fl_delete_file"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:paddingStart="@dimen/dp_2_5"
+        android:paddingEnd="@dimen/dp_12"
+        android:layout_marginStart="@dimen/dp_35">
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_width="@dimen/dp_16"
+            android:layout_height="@dimen/dp_16"
+            android:src="@drawable/ic_delete_file"/>
+    </FrameLayout>
+</LinearLayout>

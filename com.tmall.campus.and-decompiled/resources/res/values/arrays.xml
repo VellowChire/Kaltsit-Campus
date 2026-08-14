@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="WheelArrayDefault">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+    </array>
+    <array name="complain_list">
+        <item>垃圾广告</item>
+        <item>感觉有被冒犯或被歧视</item>
+        <item>广告涉及欺诈造假</item>
+        <item>广告涉及色情暴力</item>
+        <item>广告涉及违建商品/服务</item>
+        <item>对广告内容不感兴趣</item>
+    </array>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="preview_array">
+        <item>偏小字体（约0.91 倍标准字体）</item>
+        <item>标准字体</item>
+        <item>放大字体 （约1.125 倍标准字体）</item>
+        <item>特大字体 （约1.25 倍标准字体）</item>
+        <item>适老化字体 （约2.15 倍标准字体）</item>
+    </array>
+    <array name="week_string_array">
+        <item>周日</item>
+        <item>周一</item>
+        <item>周二</item>
+        <item>周三</item>
+        <item>周四</item>
+        <item>周五</item>
+        <item>周六</item>
+    </array>
+</resources>

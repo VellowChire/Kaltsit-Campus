@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cl_normal"
+    android:clipChildren="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/dp_12"
+    app:layout_constraintLeft_toLeftOf="parent"
+    app:layout_constraintTop_toTopOf="parent">
+    <com.tmall.campus.p1499ui.widget.banner.Banner
+        android:id="@+id/normal_banner"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:indicator_bottom_margin="@dimen/dp_58"
+        app:indicator_normal_color="@color/indicator_normal_color"
+        app:indicator_radius="@dimen/dp_3"
+        app:indicator_selected_color="@color/indicator_selected_color"
+        app:indicator_span="@dimen/dp_6"
+        app:layout_constraintDimensionRatio="W,250:375"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:need_round_corner="false"/>
+    <ImageView
+        android:id="@+id/view_mask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_top_thin_mask"
+        android:scaleType="fitXY"
+        android:adjustViewBounds="true"
+        app:layout_constraintBottom_toBottomOf="@+id/normal_banner"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

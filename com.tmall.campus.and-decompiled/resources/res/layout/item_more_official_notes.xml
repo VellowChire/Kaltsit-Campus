@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/ll_more_official_notes"
+    android:paddingBottom="@dimen/dp_128"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dp_0">
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_more_official_icon"
+            android:layout_width="@dimen/dp_14"
+            android:layout_height="@dimen/dp_14"
+            app:shapeAppearance="@style/CircleStyle"/>
+        <TextView
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/color_666666"
+            android:id="@+id/tv_more_official_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/more_official_notes_title"
+            android:layout_marginStart="@dimen/dp_6"/>
+        <ImageView
+            android:id="@+id/iv_more_official_arrow"
+            android:layout_width="@dimen/dp_12"
+            android:layout_height="@dimen/dp_12"
+            android:src="@drawable/ic_right_black_arrow"
+            android:layout_marginStart="@dimen/dp_6"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <TextView
+        android:textSize="@dimen/sp_12"
+        android:textColor="@color/color_999999"
+        android:id="@+id/tv_more_official_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_2"
+        android:text="@string/more_official_notes_subtitle"/>
+</androidx.appcompat.widget.LinearLayoutCompat>

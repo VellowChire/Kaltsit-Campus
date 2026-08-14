@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.tmall.campus.p1499ui.widget.CampusTitleBar
+            android:id="@+id/title_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"/>
+        <com.ali.user.mobile.p025ui.widget.AUPinnedHeaderListView
+            android:id="@+id/register_list"
+            android:visibility="visible"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:cacheColorHint="@null"
+            android:divider="@color/aliuser_region_list_divider"
+            android:dividerHeight="0px"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true">
+        <com.ali.user.mobile.p025ui.widget.AUBladeView
+            android:id="@+id/contacts_letters_list"
+            android:background="@drawable/bg_region_letter"
+            android:visibility="visible"
+            android:layout_width="@dimen/dp_25"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/dp_89"
+            android:layout_marginBottom="@dimen/dp_52"
+            android:layout_marginEnd="@dimen/dp_10"/>
+    </LinearLayout>
+</RelativeLayout>

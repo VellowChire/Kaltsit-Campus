@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <stroke
+        android:width="@dimen/dp_1"
+        android:color="@color/white"/>
+    <solid android:color="@color/cb_tab_badge"/>
+    <size
+        android:height="@dimen/dp_16"
+        android:width="@dimen/dp_16"/>
+</shape>

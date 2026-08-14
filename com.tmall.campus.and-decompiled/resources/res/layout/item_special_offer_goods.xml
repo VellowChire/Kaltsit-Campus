@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_75"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/iv_goods"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_62"
+        android:layout_marginTop="@dimen/dp_5_5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <com.tmall.campus.home.store.retail.paidmember.SpecialOfferPriceView
+        android:id="@+id/price_view"
+        android:layout_width="@dimen/dp_70"
+        android:layout_height="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_m_18"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_goods"/>
+    <TextView
+        android:textSize="@dimen/sp_12"
+        android:textColor="@color/color_191919"
+        android:gravity="start"
+        android:id="@+id/tv_goods_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_4"
+        android:maxLines="1"
+        android:singleLine="true"
+        app:layout_constraintTop_toBottomOf="@+id/price_view"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,68 @@
+package org.apache.commons.lang3.tuple;
+
+import java.util.Map;
+
+/* JADX INFO: loaded from: classes8.dex */
+public final class ImmutablePair<L, R> extends Pair<L, R> {
+    public static final ImmutablePair<?, ?>[] EMPTY_ARRAY = new ImmutablePair[0];
+    private static final ImmutablePair NULL = m86634of((Object) null, (Object) null);
+    private static final long serialVersionUID = 4954918890077093841L;
+    public final L left;
+    public final R right;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static <L, R> ImmutablePair<L, R>[] emptyArray() {
+        return (ImmutablePair<L, R>[]) EMPTY_ARRAY;
+    }
+
+    public static <L, R> Pair<L, R> left(L l) {
+        return m86634of((Object) l, (Object) null);
+    }
+
+    public static <L, R> ImmutablePair<L, R> nullPair() {
+        return NULL;
+    }
+
+    /* JADX INFO: renamed from: of */
+    public static <L, R> ImmutablePair<L, R> m86634of(L l, R r) {
+        return new ImmutablePair<>(l, r);
+    }
+
+    /* JADX INFO: renamed from: of */
+    public static <L, R> ImmutablePair<L, R> m86635of(Map.Entry<L, R> entry) {
+        L key;
+        R value;
+        if (entry != null) {
+            key = entry.getKey();
+            value = entry.getValue();
+        } else {
+            key = null;
+            value = null;
+        }
+        return new ImmutablePair<>(key, value);
+    }
+
+    public static <L, R> Pair<L, R> right(R r) {
+        return m86634of((Object) null, (Object) r);
+    }
+
+    public ImmutablePair(L l, R r) {
+        this.left = l;
+        this.right = r;
+    }
+
+    @Override // org.apache.commons.lang3.tuple.Pair
+    public L getLeft() {
+        return this.left;
+    }
+
+    @Override // org.apache.commons.lang3.tuple.Pair
+    public R getRight() {
+        return this.right;
+    }
+
+    @Override // java.util.Map.Entry
+    public R setValue(R r) {
+        throw new UnsupportedOperationException();
+    }
+}

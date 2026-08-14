@@ -1,0 +1,125 @@
+package com.google.android.exoplayer2.text;
+
+import androidx.annotation.Nullable;
+import com.google.android.exoplayer2.util.Assertions;
+import com.google.common.collect.ImmutableList;
+import java.nio.ByteBuffer;
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class ExoplayerCuesDecoder implements SubtitleDecoder {
+    public int inputBufferState;
+    public boolean released;
+    public final CueDecoder cueDecoder = new CueDecoder();
+    public final SubtitleInputBuffer inputBuffer = new SubtitleInputBuffer();
+    public final Deque<SubtitleOutputBuffer> availableOutputBuffers = new ArrayDeque();
+
+    @Override // com.google.android.exoplayer2.text.SubtitleDecoder
+    public void setPositionUs(long j) {
+    }
+
+    public ExoplayerCuesDecoder() {
+        for (int i = 0; i < 2; i++) {
+            this.availableOutputBuffers.addFirst(new SubtitleOutputBuffer() { // from class: com.google.android.exoplayer2.text.ExoplayerCuesDecoder.1
+                @Override // com.google.android.exoplayer2.decoder.DecoderOutputBuffer
+                public void release() {
+                    ExoplayerCuesDecoder.this.releaseOutputBuffer(this);
+                }
+            });
+        }
+        this.inputBufferState = 0;
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.google.android.exoplayer2.decoder.Decoder
+    @Nullable
+    public SubtitleInputBuffer dequeueInputBuffer() throws SubtitleDecoderException {
+        Assertions.checkState(!this.released);
+        if (this.inputBufferState != 0) {
+            return null;
+        }
+        this.inputBufferState = 1;
+        return this.inputBuffer;
+    }
+
+    @Override // com.google.android.exoplayer2.decoder.Decoder
+    public void queueInputBuffer(SubtitleInputBuffer subtitleInputBuffer) throws SubtitleDecoderException {
+        Assertions.checkState(!this.released);
+        Assertions.checkState(this.inputBufferState == 1);
+        Assertions.checkArgument(this.inputBuffer == subtitleInputBuffer);
+        this.inputBufferState = 2;
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.google.android.exoplayer2.decoder.Decoder
+    @Nullable
+    public SubtitleOutputBuffer dequeueOutputBuffer() throws SubtitleDecoderException {
+        Assertions.checkState(!this.released);
+        if (this.inputBufferState != 2 || this.availableOutputBuffers.isEmpty()) {
+            return null;
+        }
+        SubtitleOutputBuffer subtitleOutputBufferRemoveFirst = this.availableOutputBuffers.removeFirst();
+        if (this.inputBuffer.isEndOfStream()) {
+            subtitleOutputBufferRemoveFirst.addFlag(4);
+        } else {
+            SubtitleInputBuffer subtitleInputBuffer = this.inputBuffer;
+            subtitleOutputBufferRemoveFirst.setContent(this.inputBuffer.timeUs, new SingleEventSubtitle(subtitleInputBuffer.timeUs, this.cueDecoder.decode(((ByteBuffer) Assertions.checkNotNull(subtitleInputBuffer.data)).array())), 0L);
+        }
+        this.inputBuffer.clear();
+        this.inputBufferState = 0;
+        return subtitleOutputBufferRemoveFirst;
+    }
+
+    @Override // com.google.android.exoplayer2.decoder.Decoder
+    public void flush() {
+        Assertions.checkState(!this.released);
+        this.inputBuffer.clear();
+        this.inputBufferState = 0;
+    }
+
+    @Override // com.google.android.exoplayer2.decoder.Decoder
+    public void release() {
+        this.released = true;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public void releaseOutputBuffer(SubtitleOutputBuffer subtitleOutputBuffer) {
+        Assertions.checkState(this.availableOutputBuffers.size() < 2);
+        Assertions.checkArgument(!this.availableOutputBuffers.contains(subtitleOutputBuffer));
+        subtitleOutputBuffer.clear();
+        this.availableOutputBuffers.addFirst(subtitleOutputBuffer);
+    }
+
+    public static final class SingleEventSubtitle implements Subtitle {
+        public final ImmutableList<Cue> cues;
+        public final long timeUs;
+
+        @Override // com.google.android.exoplayer2.text.Subtitle
+        public int getEventTimeCount() {
+            return 1;
+        }
+
+        public SingleEventSubtitle(long j, ImmutableList<Cue> immutableList) {
+            this.timeUs = j;
+            this.cues = immutableList;
+        }
+
+        @Override // com.google.android.exoplayer2.text.Subtitle
+        public int getNextEventTimeIndex(long j) {
+            return this.timeUs > j ? 0 : -1;
+        }
+
+        @Override // com.google.android.exoplayer2.text.Subtitle
+        public long getEventTime(int i) {
+            Assertions.checkArgument(i == 0);
+            return this.timeUs;
+        }
+
+        @Override // com.google.android.exoplayer2.text.Subtitle
+        public List<Cue> getCues(long j) {
+            return j >= this.timeUs ? this.cues : ImmutableList.m55785of();
+        }
+    }
+}

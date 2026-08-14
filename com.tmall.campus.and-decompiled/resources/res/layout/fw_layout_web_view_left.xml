@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingLeft="10dp"
+    android:paddingRight="5dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_alignParentTop="true">
+    <ImageView
+        android:id="@+id/ptgImgBack"
+        android:padding="6dp"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/fw_img_back_arrow"
+        android:scaleType="fitStart"
+        android:layout_centerVertical="true"
+        android:contentDescription="Back"/>
+    <ImageView
+        android:id="@+id/ptgImgClose"
+        android:padding="9dp"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/fw_img_web_close"
+        android:scaleType="fitStart"
+        android:layout_toRightOf="@+id/ptgImgBack"
+        android:layout_centerVertical="true"
+        android:contentDescription="Close"/>
+</RelativeLayout>

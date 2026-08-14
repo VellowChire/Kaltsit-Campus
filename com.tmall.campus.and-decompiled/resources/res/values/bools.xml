@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
+    <bool name="alihacore_test">false</bool>
+    <bool name="alihaprotocol_test">false</bool>
+    <bool name="mtrl_btn_textappearance_all_caps">true</bool>
+    <bool name="mus_is_right_to_left">false</bool>
+    <bool name="tbrest_test">false</bool>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/iv_flower"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        android:src="@drawable/ic_guide_flower"
+        android:scaleType="fitXY"
+        android:layout_marginHorizontal="@dimen/dp_12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="W,194:351"/>
+    <TextView
+        android:textSize="@dimen/sp_16"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/tv_close_guide"
+        android:background="@drawable/bg_flower_guide_btn"
+        android:layout_width="@dimen/dp_154"
+        android:layout_height="@dimen/dp_32"
+        android:layout_marginTop="@dimen/dp_18"
+        android:text="@string/flower_guide_start"
+        android:layout_marginEnd="@dimen/dp_12"
+        app:layout_constraintEnd_toEndOf="@+id/iv_flower"
+        app:layout_constraintTop_toTopOf="@+id/iv_flower"/>
+    <FrameLayout
+        android:id="@+id/fl_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@+id/iv_flower"
+        app:layout_constraintEnd_toEndOf="@+id/iv_flower">
+        <ImageView
+            android:layout_width="@dimen/dp_16"
+            android:layout_height="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            android:layout_marginBottom="@dimen/dp_8"
+            android:src="@drawable/ic_guide_cancel"
+            android:layout_marginStart="@dimen/dp_10"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,47 @@
+package com.kwad.sdk.lib.p1161ad.desigin;
+
+import android.R;
+import android.animation.AnimatorInflater;
+import android.animation.ObjectAnimator;
+import android.animation.StateListAnimator;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.util.AttributeSet;
+import android.view.View;
+import android.view.ViewOutlineProvider;
+import androidx.annotation.Keep;
+import androidx.annotation.RequiresApi;
+import com.kwad.sdk.C14385R;
+
+/* JADX INFO: loaded from: classes5.dex */
+@Keep
+@RequiresApi(21)
+class KSViewUtilsLollipop {
+    private static final int[] STATE_LIST_ANIM_ATTRS = {R.attr.stateListAnimator};
+
+    public static void setBoundsViewOutlineProvider(View view) {
+        view.setOutlineProvider(ViewOutlineProvider.BOUNDS);
+    }
+
+    public static void setStateListAnimatorFromAttrs(View view, AttributeSet attributeSet, int i, int i2) {
+        Context context = view.getContext();
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, STATE_LIST_ANIM_ATTRS, i, i2);
+        try {
+            if (typedArrayObtainStyledAttributes.hasValue(0)) {
+                view.setStateListAnimator(AnimatorInflater.loadStateListAnimator(context, typedArrayObtainStyledAttributes.getResourceId(0, 0)));
+            }
+        } finally {
+            typedArrayObtainStyledAttributes.recycle();
+        }
+    }
+
+    public static void setDefaultAppBarLayoutStateListAnimator(View view, float f) {
+        int integer = view.getResources().getInteger(C14385R.integer.ksad_app_bar_elevation_anim_duration);
+        StateListAnimator stateListAnimator = new StateListAnimator();
+        long j = integer;
+        stateListAnimator.addState(new int[]{R.attr.enabled, C14385R.attr.ksad_state_collapsible, -C14385R.attr.ksad_state_collapsed}, ObjectAnimator.ofFloat(view, "elevation", 0.0f).setDuration(j));
+        stateListAnimator.addState(new int[]{R.attr.enabled}, ObjectAnimator.ofFloat(view, "elevation", f).setDuration(j));
+        stateListAnimator.addState(new int[0], ObjectAnimator.ofFloat(view, "elevation", 0.0f).setDuration(0L));
+        view.setStateListAnimator(stateListAnimator);
+    }
+}

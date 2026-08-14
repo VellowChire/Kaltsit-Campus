@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_40"
+    android:layout_marginTop="@dimen/dp_6"
+    android:layout_marginBottom="@dimen/dp_6"
+    android:layout_marginStart="@dimen/dp_4"
+    android:layout_marginEnd="@dimen/dp_4">
+    <TextView
+        android:textSize="@dimen/sp_14"
+        android:gravity="center"
+        android:id="@+id/tv_month"
+        android:background="@drawable/bg_white_e7e7e7_corner_8"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

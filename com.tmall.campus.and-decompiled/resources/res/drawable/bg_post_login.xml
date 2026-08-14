@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <stroke
+        android:width="@dimen/dp_1"
+        android:color="@color/white"/>
+    <gradient
+        android:startColor="@color/cb_bottom_operation_button"
+        android:endColor="@color/cb_post_login_end"
+        android:angle="0"/>
+</shape>

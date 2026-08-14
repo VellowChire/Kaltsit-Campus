@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/ll_content"
+    android:background="@drawable/bg_white_top_8"
+    android:padding="@dimen/dp_16"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_106"
+    android:paddingHorizontal="@dimen/dp_40">
+    <TextView
+        android:textSize="@dimen/sp_12"
+        android:textColor="#ff999999"
+        android:id="@+id/tv_record_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="松手发送，上滑取消"/>
+    <com.tmall.campus.p1499ui.widget.FixedPAGView
+        android:id="@+id/pag_wave"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_30"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginHorizontal="@dimen/dp_26"/>
+</LinearLayout>

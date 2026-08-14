@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.tmall.campus.ainote.detail.MindMapView
+        android:id="@+id/mind_map_view"
+        android:padding="@dimen/dp_16"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <ImageView
+        android:layout_gravity="end|top"
+        android:id="@+id/iv_close"
+        android:background="@drawable/bg_smart_note_expand_btn"
+        android:layout_width="@dimen/dp_30"
+        android:layout_height="@dimen/dp_30"
+        android:layout_marginTop="@dimen/dp_49"
+        android:src="@drawable/ic_campus_card_close"
+        android:layout_marginEnd="@dimen/dp_16"/>
+</FrameLayout>

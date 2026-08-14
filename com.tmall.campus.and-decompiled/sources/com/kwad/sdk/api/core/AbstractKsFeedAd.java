@@ -1,0 +1,26 @@
+package com.kwad.sdk.api.core;
+
+import android.content.Context;
+import android.view.View;
+import androidx.annotation.Keep;
+import androidx.annotation.Nullable;
+import com.kwad.sdk.api.KsFeedAd;
+import com.kwad.sdk.api.loader.Wrapper;
+
+/* JADX INFO: loaded from: classes5.dex */
+@KsAdSdkDynamicApi
+@Keep
+public abstract class AbstractKsFeedAd implements KsFeedAd {
+    @Nullable
+    @KsAdSdkDynamicApi
+    @Keep
+    public abstract View getFeedView2(Context context);
+
+    @Override // com.kwad.sdk.api.KsFeedAd
+    @Nullable
+    @KsAdSdkDynamicApi
+    @Keep
+    public final View getFeedView(Context context) {
+        return getFeedView2(Wrapper.wrapContextIfNeed(context));
+    }
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="@color/cb_portrait_btn_start"
+                android:endColor="@color/cb_portrait_btn_end"
+                android:angle="0"/>
+            <corners android:radius="@dimen/dp_50"/>
+        </shape>
+    </item>
+    <item
+        android:left="@dimen/dp_2_5"
+        android:top="@dimen/dp_2_5"
+        android:right="@dimen/dp_2_5"
+        android:bottom="@dimen/dp_2_5">
+        <shape
+            android:layout_height="match_parent"
+            android:shape="rectangle">
+            <corners android:radius="@dimen/dp_50"/>
+            <solid android:color="@color/color_191919"/>
+        </shape>
+    </item>
+</layer-list>

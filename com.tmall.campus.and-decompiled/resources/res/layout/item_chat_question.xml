@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="@dimen/dp_12"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/iv_send_failed"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp_24"
+        android:layout_height="@dimen/dp_24"
+        android:src="@drawable/ic_send_failed"
+        android:layout_marginEnd="@dimen/dp_8"
+        app:layout_constraintBottom_toBottomOf="@+id/ll_content"
+        app:layout_constraintEnd_toStartOf="@+id/ll_content"
+        app:layout_constraintTop_toTopOf="@+id/ll_content"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/ll_content"
+        android:background="@drawable/bg_ai_chat_self"
+        android:padding="@dimen/dp_12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:textColor="#ffffff"
+            android:id="@+id/iv_content"
+            android:visibility="gone"
+            android:layout_width="@dimen/dp_250"
+            android:layout_height="@dimen/dp_100"
+            android:layout_marginBottom="@dimen/dp_12"
+            android:scaleType="fitCenter"
+            android:maxWidth="@dimen/dp_250"
+            app:shapeAppearance="@style/RoundedStyle"/>
+        <TextView
+            android:textSize="@dimen/sp_16"
+            android:textColor="#4a6399"
+            android:id="@+id/tv_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/dp_4"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

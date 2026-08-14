@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_53"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_absent"
+        android:padding="@dimen/dp_1"
+        android:layout_width="@dimen/dp_42"
+        android:layout_height="@dimen/dp_42"
+        android:layout_marginTop="@dimen/dp_8"
+        android:src="@drawable/ic_temporarily_absent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_crown"
+        android:layout_width="@dimen/dp_26"
+        android:layout_height="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_m_8"
+        android:src="@drawable/ic_gift_rank_gold"
+        app:layout_constraintEnd_toEndOf="@+id/iv_absent"
+        app:layout_constraintStart_toStartOf="@+id/iv_absent"
+        app:layout_constraintTop_toTopOf="@+id/iv_absent"/>
+    <TextView
+        android:textSize="@dimen/sp_10"
+        android:textColor="@color/ct_topic_content"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/tv_nikename"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_1"
+        android:text="@string/temporarily_absent"
+        android:maxLines="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_absent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

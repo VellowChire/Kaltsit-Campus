@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners
+        android:bottomLeftRadius="@dimen/dp_16"
+        android:bottomRightRadius="@dimen/dp_16"/>
+    <gradient
+        android:startColor="@color/post_detail_gift_rank_end"
+        android:endColor="@color/post_detail_gift_rank_start"
+        android:angle="90"
+        android:type="linear"/>
+</shape>

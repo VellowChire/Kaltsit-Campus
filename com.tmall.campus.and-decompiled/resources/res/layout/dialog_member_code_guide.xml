@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/iv_guide"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        android:layout_marginTop="@dimen/dp_12"
+        android:src="@drawable/ic_dialog_member_guide"
+        android:layout_marginHorizontal="@dimen/dp_12"
+        app:layout_constraintDimensionRatio="W, 138:351"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <FrameLayout
+        android:id="@+id/fl_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_42"
+        app:layout_constraintEnd_toEndOf="@+id/iv_guide"
+        app:layout_constraintTop_toTopOf="@+id/iv_guide">
+        <ImageView
+            android:layout_width="@dimen/dp_16"
+            android:layout_height="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            android:layout_marginBottom="@dimen/dp_5"
+            android:src="@drawable/ic_guide_cancel"
+            android:layout_marginStart="@dimen/dp_10"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

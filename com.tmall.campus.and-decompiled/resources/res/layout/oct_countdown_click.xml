@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="bottom"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/rl_auto"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="60dp"
+        android:layout_marginHorizontal="5dp">
+        <TextView
+            android:textSize="14sp"
+            android:textColor="#ffffff"
+            android:gravity="center"
+            android:id="@+id/tv_stop"
+            android:background="@drawable/oct_bg_common"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:text="下次再说"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="3dp"/>
+        <TextView
+            android:textSize="14sp"
+            android:textColor="#ffffff"
+            android:gravity="center"
+            android:id="@+id/tv_auto"
+            android:background="@drawable/oct_bg_common"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:text="5秒后自动跳转详情页"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="3dp"/>
+    </LinearLayout>
+</RelativeLayout>

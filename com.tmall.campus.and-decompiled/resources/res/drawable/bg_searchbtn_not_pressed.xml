@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/dp_50"/>
+    <gradient
+        android:startColor="@color/cb_login_btn_default_start"
+        android:endColor="@color/cb_login_btn_default_end"
+        android:angle="0"/>
+</shape>

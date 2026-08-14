@@ -1,0 +1,68 @@
+package com.kwad.sdk.core.p1104b.p1105a;
+
+import com.kwad.sdk.commercial.p1092e.C14486b;
+import com.kwad.sdk.core.InterfaceC14555b;
+import com.kwad.sdk.core.InterfaceC14990d;
+import com.kwad.sdk.utils.C15548ac;
+import org.json.JSONObject;
+
+/* JADX INFO: renamed from: com.kwad.sdk.core.b.a.du */
+/* JADX INFO: loaded from: classes5.dex */
+public final class C14658du implements InterfaceC14990d<C14486b> {
+    @Override // com.kwad.sdk.core.InterfaceC14990d
+    /* JADX INFO: renamed from: a */
+    public final /* bridge */ /* synthetic */ void mo67250a(InterfaceC14555b interfaceC14555b, JSONObject jSONObject) {
+        m67443a((C14486b) interfaceC14555b, jSONObject);
+    }
+
+    @Override // com.kwad.sdk.core.InterfaceC14990d
+    /* JADX INFO: renamed from: b */
+    public final /* bridge */ /* synthetic */ JSONObject mo67251b(InterfaceC14555b interfaceC14555b, JSONObject jSONObject) {
+        return m67444b((C14486b) interfaceC14555b, jSONObject);
+    }
+
+    /* JADX INFO: renamed from: a */
+    private static void m67443a(C14486b c14486b, JSONObject jSONObject) {
+        if (jSONObject == null) {
+            return;
+        }
+        c14486b.status = jSONObject.optInt("status");
+        c14486b.url = jSONObject.optString("url");
+        Object obj = JSONObject.NULL;
+        if (obj.toString().equals(c14486b.url)) {
+            c14486b.url = "";
+        }
+        c14486b.aJY = jSONObject.optString("url_host");
+        if (obj.toString().equals(c14486b.aJY)) {
+            c14486b.aJY = "";
+        }
+        c14486b.aKf = jSONObject.optString("url_path");
+        if (obj.toString().equals(c14486b.aKf)) {
+            c14486b.aKf = "";
+        }
+    }
+
+    /* JADX INFO: renamed from: b */
+    private static JSONObject m67444b(C14486b c14486b, JSONObject jSONObject) {
+        if (jSONObject == null) {
+            jSONObject = new JSONObject();
+        }
+        int i = c14486b.status;
+        if (i != 0) {
+            C15548ac.putValue(jSONObject, "status", i);
+        }
+        String str = c14486b.url;
+        if (str != null && !str.equals("")) {
+            C15548ac.putValue(jSONObject, "url", c14486b.url);
+        }
+        String str2 = c14486b.aJY;
+        if (str2 != null && !str2.equals("")) {
+            C15548ac.putValue(jSONObject, "url_host", c14486b.aJY);
+        }
+        String str3 = c14486b.aKf;
+        if (str3 != null && !str3.equals("")) {
+            C15548ac.putValue(jSONObject, "url_path", c14486b.aKf);
+        }
+        return jSONObject;
+    }
+}

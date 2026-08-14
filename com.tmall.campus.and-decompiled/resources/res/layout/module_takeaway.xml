@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="@dimen/dp_8"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_title"
+        android:layout_width="@dimen/dp_59"
+        android:layout_height="@dimen/dp_14"
+        android:layout_marginTop="@dimen/dp_7"
+        android:src="@drawable/ic_takeaway_logo"
+        android:layout_marginStart="@dimen/dp_8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textSize="@dimen/sp_10"
+        android:ellipsize="end"
+        android:id="@+id/tv_operation"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:maxLength="8"
+        android:layout_marginStart="@dimen/dp_6"
+        android:paddingHorizontal="@dimen/dp_1_5"
+        android:paddingVertical="@dimen/dp_0_5"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_title"
+        app:layout_constraintStart_toEndOf="@+id/iv_title"
+        app:layout_constraintTop_toTopOf="@+id/iv_title"/>
+    <com.tmall.campus.home.store.retail.TakeawayCategoryView
+        android:id="@+id/takeaway_category_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_12"
+        app:layout_constraintTop_toBottomOf="@+id/iv_title"/>
+    <com.tmall.campus.p1499ui.widget.banner.Banner
+        android:id="@+id/banner"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/dp_8"
+        android:layout_marginHorizontal="@dimen/dp_8"
+        app:banner_cornerRadius="@dimen/dp_0"
+        app:layout_constraintDimensionRatio="W, 40: 335"
+        app:layout_constraintTop_toBottomOf="@+id/takeaway_category_view"
+        app:loopGapTime="5000"
+        app:need_indicator="false"/>
+</merge>

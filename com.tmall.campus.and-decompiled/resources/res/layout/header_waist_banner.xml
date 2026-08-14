@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tmall.campus.p1499ui.widget.banner.Banner xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/waist_banner"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_100"
+    android:layout_marginBottom="@dimen/dp_12"
+    android:layout_marginHorizontal="@dimen/dp_12"
+    app:indicator_normal_color="@color/indicator_normal_color"
+    app:indicator_radius="@dimen/dp_3"
+    app:indicator_selected_color="@color/indicator_selected_color"
+    app:indicator_span="@dimen/dp_6"/>

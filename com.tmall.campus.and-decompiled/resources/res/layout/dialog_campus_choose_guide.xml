@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cl_dialog"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@+id/iv_no_school"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        android:layout_marginTop="@dimen/dp_20"
+        android:src="@drawable/ic_guide_no_school"
+        android:scaleType="fitXY"
+        android:layout_marginHorizontal="@dimen/dp_12"
+        app:layout_constraintDimensionRatio="W, 44:351"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/iv_to_choose"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        android:layout_marginTop="@dimen/dp_10"
+        android:src="@drawable/ic_guide_to_choose"
+        android:scaleType="fitXY"
+        android:layout_marginHorizontal="@dimen/dp_12"
+        app:layout_constraintDimensionRatio="W, 86:351"
+        app:layout_constraintTop_toBottomOf="@+id/iv_no_school"/>
+    <FrameLayout
+        android:id="@+id/fl_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="@+id/iv_no_school"
+        app:layout_constraintTop_toBottomOf="@+id/iv_no_school">
+        <ImageView
+            android:layout_width="@dimen/dp_16"
+            android:layout_height="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            android:layout_marginBottom="@dimen/dp_5"
+            android:src="@drawable/ic_guide_cancel"
+            android:layout_marginStart="@dimen/dp_10"/>
+    </FrameLayout>
+    <TextView
+        android:textSize="@dimen/sp_16"
+        android:textColor="@color/color_666666"
+        android:gravity="center"
+        android:id="@+id/tv_next"
+        android:background="@drawable/bg_white_100"
+        android:layout_width="@dimen/dp_90"
+        android:layout_height="@dimen/dp_32"
+        android:layout_marginTop="@dimen/dp_12"
+        android:text="@string/feature_guide_next"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_to_choose"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

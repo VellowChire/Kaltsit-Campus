@@ -1,0 +1,36 @@
+package com.smartdigimkt.p1305c4;
+
+import android.content.Context;
+import android.content.Intent;
+import com.smartdigimkt.p1318e3.C17794a;
+
+/* JADX INFO: renamed from: com.smartdigimkt.c4.c */
+/* JADX INFO: loaded from: classes6.dex */
+public final class RunnableC17616c implements Runnable {
+
+    /* JADX INFO: renamed from: a */
+    public final /* synthetic */ Context f65303a;
+
+    /* JADX INFO: renamed from: b */
+    public final /* synthetic */ String f65304b;
+
+    /* JADX INFO: renamed from: c */
+    public final /* synthetic */ C17619f f65305c;
+
+    public RunnableC17616c(C17619f c17619f, Context context, String str) {
+        this.f65305c = c17619f;
+        this.f65303a = context;
+        this.f65304b = str;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        try {
+            Intent intentM76583a = C17619f.m76583a(this.f65305c, this.f65303a);
+            intentM76583a.putExtra("a", 2);
+            intentM76583a.putExtra("d", this.f65304b);
+            C17794a.m76777a(this.f65303a).m76779a(intentM76583a);
+        } catch (Throwable unused) {
+        }
+    }
+}

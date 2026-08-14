@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/white"/>
+    <item
+        android:gravity="center_horizontal"
+        android:height="@dimen/dp_100"
+        android:width="@dimen/dp_112"
+        android:drawable="@drawable/splash_logo"
+        android:top="@dimen/dp_190"/>
+    <item
+        android:gravity="bottom|center_horizontal"
+        android:height="@dimen/dp_24"
+        android:width="@dimen/dp_164"
+        android:drawable="@drawable/splash_label"
+        android:bottom="@dimen/dp_60"/>
+</layer-list>

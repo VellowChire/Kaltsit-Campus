@@ -1,0 +1,24 @@
+{
+  "name": "kaltsit-campus",
+  "version": "1.0.0",
+  "description": "A new Flutter project.",
+  "main": "hook_enum.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "frida-java-bridge": "^7.0.13"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1",
+    "frida-compile": "^19.0.5"
+  }
+}

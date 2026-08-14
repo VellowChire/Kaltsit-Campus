@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:gravity="top"
+        android:id="@+id/std_pop_title_bar"
+        android:background="@android:color/white"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/std_pop_title_height">
+        <TextView
+            android:textSize="18dp"
+            android:textColor="#11192d"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@+id/std_pop_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="18dp"
+            android:layout_marginRight="23dp"/>
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/std_pop_title_bar_close"
+            android:padding="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:src="@drawable/btn_close"
+            android:scaleType="fitXY"/>
+    </FrameLayout>
+    <FrameLayout
+        android:id="@+id/std_pop_fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/std_pop_title_height"/>
+</FrameLayout>

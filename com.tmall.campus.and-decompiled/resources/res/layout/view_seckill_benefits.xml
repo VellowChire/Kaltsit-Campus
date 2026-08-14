@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.tmall.campus.home.seckill.p1493ui.SeckillView
+        android:id="@+id/seckill_view"
+        android:background="@drawable/bg_white_8"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginEnd="@dimen/dp_6"/>
+    <com.tmall.campus.home.seckill.p1493ui.NewMemberBenefitsView
+        android:id="@+id/benefits_view"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="match_parent"
+        android:layout_weight="1"/>
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="@color/cb_ai_keyword_end"
+        android:endColor="@color/cb_ai_keyword_start"
+        android:angle="135"
+        android:centerColor="@color/cb_ai_keyword_center"/>
+    <corners android:radius="@dimen/dp_8"/>
+</shape>

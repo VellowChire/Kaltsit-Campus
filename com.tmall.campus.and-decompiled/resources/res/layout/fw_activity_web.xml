@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <p007cj.mobile.p012fw.widget.titlebar.PtgTitleBarWeb
+        android:id="@+id/ptgTitleBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <FrameLayout
+        android:id="@+id/webContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <p007cj.mobile.p012fw.widget.PtgWebProgressBar
+            android:id="@+id/ptgProgressBar"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:max="100"
+            android:progress="20"
+            style="@style/fw_style_progress_bar"/>
+    </FrameLayout>
+</LinearLayout>

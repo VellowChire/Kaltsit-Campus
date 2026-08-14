@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/ll_user"
+    android:layout_width="@dimen/dp_62"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/fl_avatar_container"
+        android:layout_width="@dimen/dp_50"
+        android:layout_height="@dimen/dp_50">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_gravity="center"
+            android:id="@+id/iv_user"
+            android:layout_width="@dimen/dp_44"
+            android:layout_height="@dimen/dp_44"
+            app:shapeAppearance="@style/CircleStyle"/>
+    </FrameLayout>
+    <TextView
+        android:textSize="@dimen/sp_12"
+        android:textColor="@color/color_666666"
+        android:id="@+id/tv_user"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_8"
+        android:singleLine="true"/>
+</LinearLayout>

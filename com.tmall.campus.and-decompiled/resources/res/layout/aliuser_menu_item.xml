@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textColor="@color/aliuser_default_text_color"
+    android:gravity="center"
+    android:id="@+id/aliuser_menu_item"
+    android:background="@android:color/white"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/aliuser_space_48"
+    android:minHeight="@dimen/aliuser_space_48"/>

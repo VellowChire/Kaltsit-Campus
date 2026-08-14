@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/dp_6">
+    <TextView
+        android:textSize="@dimen/sp_15"
+        android:textColor="@color/text_tab_commodity"
+        android:id="@+id/tv_tab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"/>
+    <ImageView
+        android:id="@+id/iv_tab"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_22"
+        android:adjustViewBounds="true"
+        android:layout_centerInParent="true"/>
+</RelativeLayout>

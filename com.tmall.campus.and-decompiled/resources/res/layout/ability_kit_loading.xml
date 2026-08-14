@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_gravity="center"
+        android:background="@drawable/ability_kit_progress_bg"
+        android:layout_width="100dp"
+        android:layout_height="100dp">
+        <ProgressBar
+            android:id="@+id/mega_pb_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:indeterminate="false"
+            android:layout_centerHorizontal="true"
+            style="@android:style/Widget.Holo.ProgressBar"/>
+        <TextView
+            android:textSize="14dp"
+            android:textColor="#ff999999"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:id="@+id/mega_loading_text"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/app_loading_progress"
+            android:singleLine="true"
+            android:layout_below="@+id/mega_pb_progress"
+            android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+</FrameLayout>

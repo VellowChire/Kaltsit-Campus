@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/landing_page_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/landing_page_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:textSize="16sp"
+            android:id="@+id/landing_page_close"
+            android:padding="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/adscope_webview_close_text"/>
+        <View
+            android:id="@+id/landing_page_divider"
+            android:background="@color/adscope_color_transparent_white"
+            android:layout_width="match_parent"
+            android:layout_height="0.2dp"/>
+        <biz.beizi.adn.ad.ad.nativead.render.view.asnp.prefab.LandingPageWebView
+            android:id="@+id/landing_page_main"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </LinearLayout>
+</FrameLayout>

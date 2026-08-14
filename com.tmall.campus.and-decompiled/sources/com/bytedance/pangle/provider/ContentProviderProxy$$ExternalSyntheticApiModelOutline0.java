@@ -1,0 +1,6 @@
+package com.bytedance.pangle.provider;
+
+/* JADX INFO: compiled from: R8$$SyntheticClass */
+/* JADX INFO: loaded from: classes4.dex */
+public final /* synthetic */ class ContentProviderProxy$$ExternalSyntheticApiModelOutline0 {
+}

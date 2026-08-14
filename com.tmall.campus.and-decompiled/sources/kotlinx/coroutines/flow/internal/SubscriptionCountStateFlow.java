@@ -1,0 +1,36 @@
+package kotlinx.coroutines.flow.internal;
+
+import kotlin.Metadata;
+import kotlinx.coroutines.channels.BufferOverflow;
+import kotlinx.coroutines.flow.SharedFlowImpl;
+import kotlinx.coroutines.flow.StateFlow;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX INFO: compiled from: AbstractSharedFlow.kt */
+/* JADX INFO: loaded from: classes8.dex */
+@Metadata(m86442d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0002\b\u0002\b\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u00012\b\u0012\u0004\u0012\u00020\u00020\u0003B\r\u0012\u0006\u0010\u0004\u001a\u00020\u0002¢\u0006\u0002\u0010\u0005J\u000e\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\u0002R\u0014\u0010\u0006\u001a\u00020\u00028VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b\u0007\u0010\b¨\u0006\f"}, m86443d2 = {"Lkotlinx/coroutines/flow/internal/SubscriptionCountStateFlow;", "Lkotlinx/coroutines/flow/StateFlow;", "", "Lkotlinx/coroutines/flow/SharedFlowImpl;", "initialValue", "(I)V", "value", "getValue", "()Ljava/lang/Integer;", "increment", "", "delta", "kotlinx-coroutines-core"}, m86444k = 1, m86445mv = {1, 6, 0}, m86447xi = 48)
+public final class SubscriptionCountStateFlow extends SharedFlowImpl<Integer> implements StateFlow<Integer> {
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // kotlinx.coroutines.flow.StateFlow
+    @NotNull
+    public Integer getValue() {
+        Integer numValueOf;
+        synchronized (this) {
+            numValueOf = Integer.valueOf(getLastReplayedLocked().intValue());
+        }
+        return numValueOf;
+    }
+
+    public final boolean increment(int delta) {
+        boolean zTryEmit;
+        synchronized (this) {
+            zTryEmit = tryEmit(Integer.valueOf(getLastReplayedLocked().intValue() + delta));
+        }
+        return zTryEmit;
+    }
+
+    public SubscriptionCountStateFlow(int i) {
+        super(1, Integer.MAX_VALUE, BufferOverflow.DROP_OLDEST);
+        tryEmit(Integer.valueOf(i));
+    }
+}

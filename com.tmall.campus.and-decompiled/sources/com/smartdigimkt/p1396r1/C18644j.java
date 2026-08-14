@@ -1,0 +1,31 @@
+package com.smartdigimkt.p1396r1;
+
+import android.graphics.Bitmap;
+import android.text.TextUtils;
+import com.smartdigimkt.p1385p3.InterfaceC18477l;
+import com.smartdigimkt.sdk.basead.p1406ui.AsseblemSplashATView;
+
+/* JADX INFO: renamed from: com.smartdigimkt.r1.j */
+/* JADX INFO: loaded from: classes6.dex */
+public final class C18644j implements InterfaceC18477l {
+
+    /* JADX INFO: renamed from: a */
+    public final /* synthetic */ AsseblemSplashATView f68608a;
+
+    public C18644j(AsseblemSplashATView asseblemSplashATView) {
+        this.f68608a = asseblemSplashATView;
+    }
+
+    @Override // com.smartdigimkt.p1385p3.InterfaceC18477l
+    /* JADX INFO: renamed from: a */
+    public final void mo76464a(String str) {
+    }
+
+    @Override // com.smartdigimkt.p1385p3.InterfaceC18477l
+    /* JADX INFO: renamed from: a */
+    public final void mo76465a(String str, Bitmap bitmap) {
+        if (TextUtils.equals(str, this.f68608a.f69039c.f66773e)) {
+            this.f68608a.f69004k0.setImageBitmap(bitmap);
+        }
+    }
+}

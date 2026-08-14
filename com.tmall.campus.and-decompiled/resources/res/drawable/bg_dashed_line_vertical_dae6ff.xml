@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetTop="@dimen/dp_m_1"
+    android:insetBottom="@dimen/dp_m_1">
+    <shape android:shape="rectangle">
+        <stroke
+            android:width="@dimen/dp_0_5"
+            android:color="#dae6ff"
+            android:dashWidth="@dimen/dp_4"
+            android:dashGap="@dimen/dp_2"/>
+    </shape>
+</inset>

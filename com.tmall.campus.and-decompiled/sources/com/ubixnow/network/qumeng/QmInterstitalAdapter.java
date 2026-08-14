@@ -1,0 +1,182 @@
+package com.ubixnow.network.qumeng;
+
+import android.app.Activity;
+import android.content.Context;
+import android.os.Bundle;
+import com.qumeng.advlib.api.AiClkAdManager;
+import com.qumeng.advlib.core.AdRequestParam;
+import com.qumeng.advlib.core.IMultiAdObject;
+import com.qumeng.advlib.core.IMultiAdRequest;
+import com.ubixnow.adtype.interstital.api.UMNInterstitalParams;
+import com.ubixnow.adtype.interstital.custom.UMNCustomInterstitalAdapter;
+import com.ubixnow.core.utils.error.ErrorInfo;
+import com.ubixnow.network.qumeng.QmBiddingUtils;
+import com.ubixnow.ooooo.o0000O;
+import com.ubixnow.ooooo.o000O;
+import com.ubixnow.ooooo.o000O00;
+import com.ubixnow.ooooo.o00O00;
+import com.ubixnow.ooooo.oO00o00;
+import com.ubixnow.ooooo.oO00o00O;
+import p007cj.mobile.adsdk.lib.constants.BiddingConst;
+
+/* JADX INFO: loaded from: classes8.dex */
+public class QmInterstitalAdapter extends UMNCustomInterstitalAdapter {
+    private final String OooO00o = this.customTag + getClass().getSimpleName();
+    private IMultiAdObject OooO0O0;
+    private o0000O OooO0OO;
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public void loadAd() {
+        showLog(this.OooO00o, "loadAd");
+        AdRequestParam adRequestParamBuild = new AdRequestParam.Builder().adslotID(this.adsSlotid).adType(2).adLoadListener(new AdRequestParam.ADLoadListener() { // from class: com.ubixnow.network.qumeng.QmInterstitalAdapter.2
+            @Override // com.qumeng.advlib.core.AdRequestParam.ADLoadListener
+            public void onADLoaded(IMultiAdObject iMultiAdObject) {
+                QmInterstitalAdapter qmInterstitalAdapter = QmInterstitalAdapter.this;
+                qmInterstitalAdapter.showLog(qmInterstitalAdapter.OooO00o, "onADLoaded: ");
+                QmInterstitalAdapter qmInterstitalAdapter2 = QmInterstitalAdapter.this;
+                if (qmInterstitalAdapter2.loadListener != null) {
+                    if (iMultiAdObject != null) {
+                        qmInterstitalAdapter2.OooO0O0 = iMultiAdObject;
+                        if (iMultiAdObject.getImageUrls() != null && iMultiAdObject.getImageUrls().size() > 0) {
+                            QmInterstitalAdapter.this.absUbixInfo.feedbackImgUrl = iMultiAdObject.getImageUrls().get(0);
+                        }
+                        QmInterstitalAdapter qmInterstitalAdapter3 = QmInterstitalAdapter.this;
+                        if (qmInterstitalAdapter3.mBaseAdConfig.OooO00o.OooOO0O == 1) {
+                            qmInterstitalAdapter3.showLog(qmInterstitalAdapter3.OooO00o, "price:" + QmInterstitalAdapter.this.OooO0O0.getECPM());
+                            QmInterstitalAdapter qmInterstitalAdapter4 = QmInterstitalAdapter.this;
+                            qmInterstitalAdapter4.absUbixInfo.setBiddingEcpm(qmInterstitalAdapter4.OooO0O0.getECPM());
+                        }
+                    } else {
+                        qmInterstitalAdapter2.absUbixInfo.checkMaterialStatus = 7;
+                    }
+                    QmInterstitalAdapter qmInterstitalAdapter5 = QmInterstitalAdapter.this;
+                    qmInterstitalAdapter5.loadListener.onAdCacheSuccess(qmInterstitalAdapter5.absUbixInfo);
+                }
+            }
+
+            @Override // com.qumeng.advlib.core.AdRequestParam.ADLoadListener
+            public void onAdFailed(String str) {
+                QmInterstitalAdapter qmInterstitalAdapter = QmInterstitalAdapter.this;
+                qmInterstitalAdapter.showLog(qmInterstitalAdapter.OooO00o, "onError: code msg:" + str);
+                o000O00 o000o00 = QmInterstitalAdapter.this.loadListener;
+                if (o000o00 != null) {
+                    o000o00.onNoAdError(new ErrorInfo(oO00o00.ubix_no_ad, oO00o00.ubix_no_ad_msg, BiddingConst.ADN_ID.OTHER, str).setInfo((Object) QmInterstitalAdapter.this.absUbixInfo));
+                }
+            }
+        }).build();
+        IMultiAdRequest iMultiAdRequestCreateAdRequest = AiClkAdManager.getInstance().createAdRequest();
+        if (iMultiAdRequestCreateAdRequest != null) {
+            iMultiAdRequestCreateAdRequest.invokeADV(adRequestParamBuild);
+        }
+    }
+
+    @Override // com.ubixnow.ooooo.o0O0ooO
+    public void destory() {
+        try {
+            showLog(this.OooO00o, "--destory: ");
+            IMultiAdObject iMultiAdObject = this.OooO0O0;
+            if (iMultiAdObject != null) {
+                iMultiAdObject.destroy();
+            }
+        } catch (Exception e) {
+            oO00o00O.OooO00o(e);
+        }
+    }
+
+    @Override // com.ubixnow.adtype.interstital.custom.UMNCustomInterstitalAdapter
+    public void loadInterstitalAd(Context context, o0000O o0000o) {
+        this.OooO0OO = o0000o;
+        createADInfo(o0000o);
+        QmInitManager.getInstance().initSDK(context, o0000o, new o000O() { // from class: com.ubixnow.network.qumeng.QmInterstitalAdapter.1
+            @Override // com.ubixnow.ooooo.o000O
+            public void onError(Throwable th) {
+                o000O00 o000o00 = QmInterstitalAdapter.this.loadListener;
+                if (o000o00 != null) {
+                    o000o00.onNoAdError(QmInitManager.getErrorInfo(th.getMessage()).setInfo((Object) QmInterstitalAdapter.this.absUbixInfo));
+                }
+            }
+
+            @Override // com.ubixnow.ooooo.o000O
+            public void onSuccess() {
+                QmInterstitalAdapter.this.loadAd();
+            }
+        });
+    }
+
+    @Override // com.ubixnow.ooooo.o00oOoo
+    public void notifyLoss(o00O00 o00o00) {
+        try {
+            if (this.OooO0O0 != null) {
+                QmBiddingUtils.QmBiddingFeedbackBean failInfo = QmBiddingUtils.getFailInfo(o00o00);
+                this.OooO0O0.lossNotice(failInfo.OooO00o, failInfo.OooO0O0, failInfo.OooO0OO);
+                if (oO00o00O.OooO00o) {
+                    oO00o00O.OooO0OO(this.OooO00o, "竞价回传_notifyLoss:胜出者价格:" + failInfo.OooO00o + "  竞价失败原因:" + failInfo.OooO0O0 + "  胜出者:" + failInfo.OooO0OO);
+                }
+            }
+        } catch (Throwable th) {
+            oO00o00O.OooO00o(th);
+        }
+    }
+
+    @Override // com.ubixnow.ooooo.o00oOoo
+    public void notifyWin(o00O00 o00o00) {
+        try {
+            IMultiAdObject iMultiAdObject = this.OooO0O0;
+            if (iMultiAdObject != null) {
+                iMultiAdObject.winNotice(QmBiddingUtils.getSecondPrice(o00o00));
+                if (oO00o00O.OooO00o) {
+                    oO00o00O.OooO0OO(this.OooO00o, "竞价回传_notifyWin:" + QmBiddingUtils.getSecondPrice(o00o00));
+                }
+            }
+        } catch (Exception e) {
+            oO00o00O.OooO00o(e);
+        }
+    }
+
+    @Override // com.ubixnow.adtype.interstital.custom.UMNCustomInterstitalAdapter
+    public void show(Activity activity) {
+        IMultiAdObject iMultiAdObject = this.OooO0O0;
+        if (iMultiAdObject != null) {
+            iMultiAdObject.showInteractionAd(activity, new AdRequestParam.ADInteractionListener() { // from class: com.ubixnow.network.qumeng.QmInterstitalAdapter.3
+                @Override // com.qumeng.advlib.core.IMultiAdObject.ADEventListener
+                public void onADExposed() {
+                    QmInterstitalAdapter qmInterstitalAdapter = QmInterstitalAdapter.this;
+                    qmInterstitalAdapter.showLog(qmInterstitalAdapter.OooO00o, "--onADExposed: ");
+                    if (QmInterstitalAdapter.this.eventListener != null) {
+                        QmInterstitalAdapter.this.eventListener.onAdShow(QmInterstitalAdapter.this.absUbixInfo);
+                    }
+                }
+
+                @Override // com.qumeng.advlib.core.IMultiAdObject.ADEventListener
+                public void onAdClick() {
+                    QmInterstitalAdapter qmInterstitalAdapter = QmInterstitalAdapter.this;
+                    qmInterstitalAdapter.showLog(qmInterstitalAdapter.OooO00o, "--onAdClick: ");
+                    if (QmInterstitalAdapter.this.eventListener != null) {
+                        QmInterstitalAdapter.this.eventListener.onAdClick(QmInterstitalAdapter.this.absUbixInfo);
+                    }
+                    if ((QmInterstitalAdapter.this.OooO0OO.OooO0o0 instanceof UMNInterstitalParams) && ((UMNInterstitalParams) QmInterstitalAdapter.this.OooO0OO.OooO0o0).closeAfterClick) {
+                        AiClkAdManager.getInstance().closeInteractionAd(QmInterstitalAdapter.this.OooO0O0);
+                    }
+                }
+
+                @Override // com.qumeng.advlib.core.AdRequestParam.ADInteractionListener
+                public void onAdClose(Bundle bundle) {
+                    QmInterstitalAdapter qmInterstitalAdapter = QmInterstitalAdapter.this;
+                    qmInterstitalAdapter.showLog(qmInterstitalAdapter.OooO00o, "--onAdDismiss: ");
+                    if (QmInterstitalAdapter.this.eventListener != null) {
+                        QmInterstitalAdapter.this.eventListener.onAdDismiss(QmInterstitalAdapter.this.absUbixInfo);
+                    }
+                }
+
+                @Override // com.qumeng.advlib.core.IMultiAdObject.ADEventListener
+                public void onAdFailed(String str) {
+                    QmInterstitalAdapter qmInterstitalAdapter = QmInterstitalAdapter.this;
+                    qmInterstitalAdapter.showLog(qmInterstitalAdapter.OooO00o, "--onShowError: " + str);
+                    if (QmInterstitalAdapter.this.eventListener != null) {
+                        QmInterstitalAdapter.this.eventListener.onShowError(new ErrorInfo(BiddingConst.ADN_ID.OTHER, str).setInfo((Object) QmInterstitalAdapter.this.absUbixInfo));
+                    }
+                }
+            });
+        }
+    }
+}

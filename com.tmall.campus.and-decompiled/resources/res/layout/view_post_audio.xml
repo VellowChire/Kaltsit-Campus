@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_fff1f3_corner_8"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_48"
+    android:paddingHorizontal="@dimen/dp_8">
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:layout_width="@dimen/dp_24"
+        android:layout_height="@dimen/dp_24"
+        android:src="@drawable/ic_red_white_play"/>
+    <TextView
+        android:textSize="@dimen/sp_15"
+        android:textColor="#ff2842"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/tv_audio_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_32"/>
+    <com.tmall.campus.p1499ui.widget.FixedPAGView
+        android:layout_gravity="end|center_vertical"
+        android:id="@+id/pag_audio_play"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp_14"
+        android:layout_height="@dimen/dp_24"/>
+    <ImageView
+        android:layout_gravity="end|center_vertical"
+        android:id="@+id/iv_audio_wave"
+        android:visibility="visible"
+        android:layout_width="@dimen/dp_14"
+        android:layout_height="@dimen/dp_24"
+        android:src="@drawable/ic_post_wave"/>
+</merge>

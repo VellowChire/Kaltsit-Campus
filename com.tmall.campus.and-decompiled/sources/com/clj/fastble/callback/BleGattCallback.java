@@ -1,0 +1,19 @@
+package com.clj.fastble.callback;
+
+import android.annotation.TargetApi;
+import android.bluetooth.BluetoothGatt;
+import android.bluetooth.BluetoothGattCallback;
+import com.clj.fastble.data.BleDevice;
+import com.clj.fastble.exception.BleException;
+
+/* JADX INFO: loaded from: classes4.dex */
+@TargetApi(18)
+public abstract class BleGattCallback extends BluetoothGattCallback {
+    public abstract void onConnectFail(BleDevice bleDevice, BleException bleException);
+
+    public abstract void onConnectSuccess(BleDevice bleDevice, BluetoothGatt bluetoothGatt, int i);
+
+    public abstract void onDisConnected(boolean z, BleDevice bleDevice, BluetoothGatt bluetoothGatt, int i);
+
+    public abstract void onStartConnect();
+}

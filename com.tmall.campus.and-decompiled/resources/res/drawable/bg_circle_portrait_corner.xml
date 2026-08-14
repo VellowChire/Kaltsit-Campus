@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <stroke
+        android:width="@dimen/dp_0_5"
+        android:color="@color/white"/>
+    <solid android:color="@color/cb_portrait_success_corner"/>
+    <size
+        android:height="@dimen/dp_16"
+        android:width="@dimen/dp_16"/>
+</shape>

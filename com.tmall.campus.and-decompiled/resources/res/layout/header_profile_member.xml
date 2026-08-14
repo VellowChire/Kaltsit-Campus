@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dp_11"
+    android:layout_marginHorizontal="@dimen/dp_12">
+    <com.tmall.campus.profile.p1496ui.benefit.BenefitCard
+        android:id="@+id/benefit_card"
+        android:visibility="gone"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_170"/>
+    <com.tmall.campus.profile.p1496ui.paidvip.PaidVipView
+        android:id="@+id/paid_vip_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

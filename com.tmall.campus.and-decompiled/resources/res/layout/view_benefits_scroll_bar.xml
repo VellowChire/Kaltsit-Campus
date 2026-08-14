@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/bg_benefits_bar"
+    android:layout_width="@dimen/dp_24"
+    android:layout_height="@dimen/dp_3">
+    <View
+        android:id="@+id/view_bar_handle"
+        android:background="@drawable/bg_benefits_bar_handle"
+        android:layout_width="@dimen/dp_13"
+        android:layout_height="match_parent"/>
+</LinearLayout>

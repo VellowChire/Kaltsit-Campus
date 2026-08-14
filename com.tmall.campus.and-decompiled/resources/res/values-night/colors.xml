@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ad_appdownloader_notification_text">#ffffff</color>
+    <color name="aliuser_color_black">#ffffff</color>
+    <color name="aliuser_color_light_gray">#ffffff</color>
+    <color name="aliuser_color_lightest_gray">#222222</color>
+    <color name="aliuser_contact_click_color">#16161a</color>
+    <color name="aliuser_contact_default_item_color">#16161a</color>
+    <color name="aliuser_contact_item_bg">#16161a</color>
+    <color name="aliuser_default_text_color">#dddddd</color>
+    <color name="aliuser_dialog_bg">#25252b</color>
+    <color name="aliuser_region_bg_color">#333337</color>
+    <color name="aliuser_region_chosen_color">#24a5ff</color>
+    <color name="aliuser_region_list_divider">#25252b</color>
+    <color name="tb_brand_primary_light">#ff311d11</color>
+    <color name="tb_brand_tm_light">#ff2f111c</color>
+    <color name="tb_fill_normal1">#ff1c222e</color>
+    <color name="tb_fill_normal2">#ff444c5a</color>
+    <color name="tb_general_1">#ff0e1119</color>
+    <color name="tb_line1">#ff2b303c</color>
+    <color name="tb_text_primary">#fff3f6f8</color>
+    <color name="tb_text_secondary1">#ffcacfd7</color>
+</resources>

@@ -1,0 +1,78 @@
+package com.google.common.hash;
+
+import com.google.common.base.Preconditions;
+import com.google.errorprone.annotations.CanIgnoreReturnValue;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+
+/* JADX INFO: loaded from: classes4.dex */
+@CanIgnoreReturnValue
+public abstract class AbstractByteHasher extends AbstractHasher {
+    public final ByteBuffer scratch = ByteBuffer.allocate(8).order(ByteOrder.LITTLE_ENDIAN);
+
+    public abstract void update(byte b);
+
+    public abstract void update(byte[] bArr, int i, int i2);
+
+    public void update(byte[] bArr) {
+        update(bArr, 0, bArr.length);
+    }
+
+    public void update(ByteBuffer byteBuffer) {
+        if (byteBuffer.hasArray()) {
+            update(byteBuffer.array(), byteBuffer.arrayOffset() + byteBuffer.position(), byteBuffer.remaining());
+            Java8Compatibility.position(byteBuffer, byteBuffer.limit());
+        } else {
+            for (int iRemaining = byteBuffer.remaining(); iRemaining > 0; iRemaining--) {
+                update(byteBuffer.get());
+            }
+        }
+    }
+
+    public final Hasher update(int i) {
+        try {
+            update(this.scratch.array(), 0, i);
+            return this;
+        } finally {
+            Java8Compatibility.clear(this.scratch);
+        }
+    }
+
+    @Override // com.google.common.hash.AbstractHasher, com.google.common.hash.PrimitiveSink
+    public Hasher putBytes(byte[] bArr) {
+        Preconditions.checkNotNull(bArr);
+        update(bArr);
+        return this;
+    }
+
+    @Override // com.google.common.hash.AbstractHasher, com.google.common.hash.Hasher
+    public Hasher putBytes(byte[] bArr, int i, int i2) {
+        Preconditions.checkPositionIndexes(i, i + i2, bArr.length);
+        update(bArr, i, i2);
+        return this;
+    }
+
+    @Override // com.google.common.hash.Hasher
+    public Hasher putBytes(ByteBuffer byteBuffer) {
+        update(byteBuffer);
+        return this;
+    }
+
+    @Override // com.google.common.hash.PrimitiveSink
+    public Hasher putInt(int i) {
+        this.scratch.putInt(i);
+        return update(4);
+    }
+
+    @Override // com.google.common.hash.PrimitiveSink
+    public Hasher putLong(long j) {
+        this.scratch.putLong(j);
+        return update(8);
+    }
+
+    @Override // com.google.common.hash.AbstractHasher
+    public Hasher putChar(char c) {
+        this.scratch.putChar(c);
+        return update(2);
+    }
+}

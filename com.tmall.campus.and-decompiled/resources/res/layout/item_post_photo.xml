@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="0dp">
+    <com.tmall.campus.player.VideoPlayerView
+        android:id="@+id/video_player"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:surface_type="texture_view"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center"
+        android:id="@+id/iv_photo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+    <FrameLayout
+        android:id="@+id/fl_play_mark"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center"
+            android:id="@+id/iv_play"
+            android:layout_width="@dimen/dp_25"
+            android:layout_height="@dimen/dp_33"
+            android:src="@drawable/ic_post_video_play"
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:textSize="@dimen/sp_12"
+            android:textColor="@color/white"
+            android:layout_gravity="end|bottom"
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_4"
+            android:shadowColor="#66000000"
+            android:shadowDy="3"
+            android:shadowRadius="5"
+            android:layout_marginEnd="@dimen/dp_4"/>
+    </FrameLayout>
+</androidx.cardview.widget.CardView>

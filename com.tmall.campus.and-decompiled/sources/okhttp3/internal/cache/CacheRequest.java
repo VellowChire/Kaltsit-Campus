@@ -1,0 +1,11 @@
+package okhttp3.internal.cache;
+
+import java.io.IOException;
+import okio.Sink;
+
+/* JADX INFO: loaded from: classes8.dex */
+public interface CacheRequest {
+    void abort();
+
+    Sink body() throws IOException;
+}

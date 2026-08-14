@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <solid android:color="#bcdede"/>
+            <corners android:radius="@dimen/dp_50"/>
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <bitmap
+                android:gravity="center"
+                android:src="@drawable/ic_back_to_school_progress"/>
+        </clip>
+    </item>
+</layer-list>

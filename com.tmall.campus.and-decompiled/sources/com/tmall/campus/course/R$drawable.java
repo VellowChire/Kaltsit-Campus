@@ -1,0 +1,83 @@
+package com.tmall.campus.course;
+
+/* JADX INFO: loaded from: classes7.dex */
+public final class R$drawable {
+    public static int bg_8474ff_corner_50 = 2131231088;
+    public static int bg_ai_import = 2131231101;
+    public static int bg_badge_red_circle = 2131231151;
+    public static int bg_bfbfbf_corner_8_dash = 2131231159;
+    public static int bg_button_rounded_blue = 2131231184;
+    public static int bg_button_stroke_rounded = 2131231185;
+    public static int bg_button_stroke_white = 2131231186;
+    public static int bg_button_stroke_white_20 = 2131231187;
+    public static int bg_course_add_placeholder = 2131231225;
+    public static int bg_course_bottom_dialog = 2131231226;
+    public static int bg_course_item_name_yellow = 2131231227;
+    public static int bg_course_tag = 2131231228;
+    public static int bg_course_toast = 2131231229;
+    public static int bg_curr_day = 2131231230;
+    public static int bg_delete_course = 2131231246;
+    public static int bg_e1e1e1_corner_50 = 2131231251;
+    public static int bg_ff2842_corner_50 = 2131231287;
+    public static int bg_home_top = 2131231318;
+    public static int bg_new = 2131231347;
+    public static int bg_no_course_import = 2131231348;
+    public static int bg_picker_border_gray = 2131231398;
+    public static int bg_red_accent_bar = 2131231455;
+    public static int bg_semester_selected = 2131231474;
+    public static int bg_switch_curr_week = 2131231499;
+    public static int bg_use_time_table_button = 2131231528;
+    public static int bg_week_num = 2131231544;
+    public static int bg_week_number_select = 2131231545;
+    public static int bg_week_number_unselect = 2131231546;
+    public static int bg_white_corner_right_16 = 2131231562;
+    public static int ic_ai_note = 2131231747;
+    public static int ic_red_info = 2131232236;
+    public static int ic_remin_course_arrow = 2131232242;
+    public static int ic_triangle_down_black = 2131232361;
+    public static int icon_add = 2131232434;
+    public static int icon_add_class = 2131232435;
+    public static int icon_afternoon = 2131232436;
+    public static int icon_arrow = 2131232437;
+    public static int icon_arrow_down = 2131232438;
+    public static int icon_arrow_up = 2131232439;
+    public static int icon_clear_course = 2131232440;
+    public static int icon_course_address = 2131232442;
+    public static int icon_course_back = 2131232443;
+    public static int icon_course_name = 2131232444;
+    public static int icon_course_num = 2131232445;
+    public static int icon_course_period = 2131232446;
+    public static int icon_course_teacher = 2131232447;
+    public static int icon_delete_semester = 2131232448;
+    public static int icon_failed = 2131232449;
+    public static int icon_guide = 2131232450;
+    public static int icon_guide_step1 = 2131232451;
+    public static int icon_guide_step2 = 2131232452;
+    public static int icon_has_select = 2131232453;
+    public static int icon_home_more = 2131232454;
+    public static int icon_morning = 2131232455;
+    public static int icon_night = 2131232456;
+    public static int icon_not_select = 2131232457;
+    public static int icon_processing = 2131232459;
+    public static int icon_section_add = 2131232461;
+    public static int icon_section_minus = 2131232462;
+    public static int icon_semester_bg = 2131232463;
+    public static int icon_semester_bg_selected = 2131232464;
+    public static int icon_semester_curr_no_course = 2131232465;
+    public static int icon_semester_has_course = 2131232466;
+    public static int icon_semester_no_course = 2131232467;
+    public static int icon_semester_remind = 2131232468;
+    public static int icon_semester_start_time = 2131232469;
+    public static int icon_share = 2131232470;
+    public static int icon_success = 2131232471;
+    public static int shape_edittext_gray_stroke = 2131233162;
+    public static int switch_custom_thumb_off = 2131233172;
+    public static int switch_custom_thumb_on = 2131233173;
+    public static int switch_custom_thumb_selector = 2131233174;
+    public static int switch_custom_track_off = 2131233175;
+    public static int switch_custom_track_on = 2131233176;
+    public static int switch_custom_track_selector = 2131233177;
+
+    private R$drawable() {
+    }
+}
